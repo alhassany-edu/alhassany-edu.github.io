@@ -345,7 +345,7 @@ body{
     var name=(document.getElementById('studentName').value||'').trim();
     document.getElementById('remark').innerHTML=
       (name?'<b>'+name.replace(/[<>&]/g,'')+'</b>،<br>':'')+r+
-      '<ul><li>الأسئلة اللي حاولت فيها: '+ar(document.querySelectorAll('input[type=radio]:checked').length+((document.querySelector('[name=q1]').value||'').trim()?1:0))+' من ٦</li>'+
+      '<ul><li>الأسئلة اللي حاولت فيها: '+ar(document.querySelectorAll('input[type=radio]:checked').length+((document.querySelector('[name=q1]').value||'').trim()?1:0)+((document.querySelector('[name=q3]').value||'').trim()?1:0))+' من ٦</li>'+
       '<li>الوقت اللي قعدته: أقل من اللازم</li>'+
       '<li>فرصة النجاح في الدور التاني: '+(total>=18?'كانت كبيرة جدًا، بس النتيجة اتقررت':'زي ما هي')+'</li></ul>';
     result.classList.add('on');
